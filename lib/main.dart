@@ -1,3 +1,5 @@
+import 'package:barber_app/pages/home.dart';
+import 'package:barber_app/pages/login.dart';
 import 'package:barber_app/pages/onboarding.dart';
 import 'package:flutter/material.dart';
 
@@ -8,19 +10,15 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
       theme: ThemeData(
-       
-      
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: Onboarding(),
+      home:Home(),
     );
   }
 }
-

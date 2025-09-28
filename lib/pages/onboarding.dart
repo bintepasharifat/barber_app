@@ -40,7 +40,7 @@ class _OnboardingState extends State<Onboarding> {
                       elevation: 4.0,
                       borderRadius: BorderRadius.circular(10),
                       child: Container(
-                        height: 70,
+                        height: 50,
                         width: 280,
                         padding: EdgeInsets.all(10),
                         decoration: BoxDecoration(
